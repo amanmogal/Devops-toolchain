@@ -8,7 +8,7 @@
     "test": "echo \"No tests specified\" && exit 0"
   },
   "dependencies": {
-    "express": "^4.21.2",
+    "express": "^4.22.1",
     "prom-client": "^15.1.3"
   }
 }
